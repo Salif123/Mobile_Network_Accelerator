@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Turbo Downloader</string>
+    <string name="app_header">Dual-Network Accelerator</string>
+    <string name="url_hint">File URL</string>
+    <!-- Ideally, don't hardcode test URLs in production apps, but it's useful here for testing -->
+    <string name="default_test_url">https://freetestdata.com/wp-content/uploads/2021/09/20MB-TESTFILE.zip</string>
+
+    <!-- Fixed Ellipses below -->
+    <string name="wifi_searching">Wi-Fi: Searching&#8230;</string>
+    <string name="data_searching">Data: Searching&#8230;</string>
+
+    <string name="start_download">Start Turbo Download</string>
+    <string name="terminal_label">Terminal Output:</string>
+
+    <string name="system_ready">&gt; System Ready&#8230;</string>
+
+    <string name="wifi_connected">Wi-Fi: CONNECTED</string>
+    <string name="wifi_lost">Wi-Fi: LOST</string>
+    <string name="data_connected">Data: CONNECTED</string>
+    <string name="data_lost">Data: LOST</string>
+    <string name="error_networks">ERROR: Both networks must be connected!</string>
+    <string name="toast_wait">Wait for both Wi-Fi and Data</string>
+
+    <string name="speed_calculating">Calc Speed&#8230;</string>
+    <string name="speed_result_fmt">%1$.1f MB/s</string>
+</resources>
